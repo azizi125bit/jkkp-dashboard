@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+font-family:Segoe UI;
+}
+.box{
+background:white;
+padding:40px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+input{
+display:block;
+margin:10px auto;
+padding:10px;
+width:220px;
+}
+button{
+padding:10px 20px;
+background:#1e3c72;
+color:white;
+border:none;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Admin Login</h2>
+<input id="u" placeholder="username">
+<input id="p" type="password" placeholder="password">
+<button onclick="login()">Login</button>
+<p id="msg" style="color:red"></p>
+</div>
+
+<script>
+function login(){
+if(u.value==="admin" && p.value==="1234"){
+localStorage.setItem("auth","true");
+location.href="index.html";
+}else{
+msg.innerText="Login salah";
+}
+}
+</script>
+
+</body>
+</html>
